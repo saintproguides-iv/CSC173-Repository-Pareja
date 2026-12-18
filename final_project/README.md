@@ -120,7 +120,7 @@ Training observation: validation Spearman peaked at 0.674 at epoch 6 and then fe
 
 ### Demo
 - Notebook: `CSC173_Pareja_v2.ipynb` (end-to-end on Colab).
-- **TODO:** [Video: CSC173_Pareja_Final.mp4](demo/CSC173_Pareja_Final.mp4)
+- [Video: CSC173_Pareja_Final.mp4](demo/CSC173_Pareja_Final.mp4)
 
 ## Discussion
 - **Strengths:** The fine-tuned model reaches human-level rank correlation (0.682 vs about 0.68), the evaluation recipe is chosen on validation only, every comparison has bootstrap confidence intervals, and a category-only control shows the model learns more than scene type.
